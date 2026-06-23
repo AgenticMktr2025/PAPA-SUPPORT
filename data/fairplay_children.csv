@@ -1,0 +1,41 @@
+family,deck,suit,cluster,card_name,is_child_focused,notes
+Children-focused subset,Fair Play,Home,Daily home,Groceries,true,Included in children subset as meal/feeding foundation
+Children-focused subset,Fair Play,Home,Daily home,Meal Planning,true,
+Children-focused subset,Fair Play,Home,Daily home,Meal Prep & Cooking,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Bathing & Grooming (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Bedtime (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Morning Routine (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Feeding (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Clothing (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Lunch Box,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Health Appointments (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Dental (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Illness (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Discipline & Boundaries,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Listening (Kids),true,Emotional attunement and availability
+Children-focused subset,Fair Play,Caregiving,Child care,Hard Questions (Kids),true,"Death, sex, values, identity"
+Children-focused subset,Fair Play,Caregiving,Child care,Worrying (About Kids),true,Mental load of child welfare
+Children-focused subset,Fair Play,Caregiving,Child care,Imagination & Play,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Reading (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Homework Help,true,
+Children-focused subset,Fair Play,Caregiving,Child care,School Administration,true,"Forms, portals, communications"
+Children-focused subset,Fair Play,Caregiving,Child care,Teacher Communication,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Tutoring & Enrichment,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Extracurricular Activities,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Drop-off & Pick-up,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Playdates,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Friendship Cultivation (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Parties (Kids),true,
+Children-focused subset,Fair Play,Caregiving,Child care,Birthday Celebrations (Kids),true,Friends' birthday logistics
+Children-focused subset,Fair Play,Caregiving,Child care,Nights Out & Babysitter,true,"Finding, booking, briefing caregivers"
+Children-focused subset,Fair Play,Caregiving,Child care,Kindness & Charitable Acts (Kids),true,Teaching empathy and giving
+Children-focused subset,Fair Play,Caregiving,Child care,Spiritual Development,true,
+Children-focused subset,Fair Play,Caregiving,Child care,Magic & Wonder (Kids),true,"Cultivating joy, curiosity, surprise"
+Children-focused subset,Fair Play,Magic,Relationship rituals,Family Fun,true,
+Children-focused subset,Fair Play,Magic,Relationship rituals,Family Meeting,true,Regular check-ins as a family unit
+Children-focused subset,Fair Play,Magic,Relationship rituals,Traditions & Rituals,true,
+Children-focused subset,Fair Play,Magic,Relationship rituals,Memory Making,true,"Photos, albums, storytelling"
+Children-focused subset,Fair Play,Magic,Relationship rituals,Keepsakes & Photos,true,
+Children-focused subset,Fair Play,Wild,Major life events,New Baby,true,Logistics of a new child joining
+Children-focused subset,Fair Play,Unicorn Space,Personal space,Unicorn Space (Partner 1),true,Protected time for personal passions
+Children-focused subset,Fair Play,Unicorn Space,Personal space,Unicorn Space (Partner 2),true,Protected time for personal passions
