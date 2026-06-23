@@ -1,0 +1,101 @@
+family,deck,suit,cluster,card_name,is_child_focused,notes
+Core relationship deck,Fair Play,Home,Daily home,Cleaning,false,
+Core relationship deck,Fair Play,Home,Daily home,Dishes,false,
+Core relationship deck,Fair Play,Home,Daily home,Laundry,false,
+Core relationship deck,Fair Play,Home,Daily home,Dry Cleaning,false,
+Core relationship deck,Fair Play,Home,Daily home,Tidying & Clutter,false,
+Core relationship deck,Fair Play,Home,Daily home,Garbage & Recycling,false,
+Core relationship deck,Fair Play,Home,Daily home,Groceries,true,Included in children subset as meal/feeding foundation
+Core relationship deck,Fair Play,Home,Daily home,Meal Planning,true,
+Core relationship deck,Fair Play,Home,Daily home,Meal Prep & Cooking,true,
+Core relationship deck,Fair Play,Home,Daily home,Lunch Box,false,Lunch box for kids handled separately in Caregiving
+Core relationship deck,Fair Play,Home,Daily home,Household Supplies,false,"Toilet paper, cleaning products, staples"
+Core relationship deck,Fair Play,Home,Daily home,Pest Control,false,
+Core relationship deck,Fair Play,Home,Daily home,Home Maintenance,false,
+Core relationship deck,Fair Play,Home,Daily home,Lawn & Garden,false,
+Core relationship deck,Fair Play,Home,Daily home,Storage Organization,false,
+Core relationship deck,Fair Play,Home,Daily home,Home Furnishings & Decor,false,
+Core relationship deck,Fair Play,Home,Daily home,Technology & IT,false,"Home devices, wifi, streaming"
+Core relationship deck,Fair Play,Home,Daily home,Electricity & Utilities,false,
+Core relationship deck,Fair Play,Home,Daily home,Packing,false,Travel and overnight packing
+Core relationship deck,Fair Play,Home,Daily home,Renters & Home Insurance,false,
+Core relationship deck,Fair Play,Out,External admin,Auto,false,
+Core relationship deck,Fair Play,Out,External admin,Bill Payment,false,
+Core relationship deck,Fair Play,Out,External admin,Financial Planning,false,"Investments, savings, budgeting"
+Core relationship deck,Fair Play,Out,External admin,Taxes,false,
+Core relationship deck,Fair Play,Out,External admin,Legal Documents,false,"Wills, insurance, contracts"
+Core relationship deck,Fair Play,Out,External admin,Home Purchase or Rental,false,
+Core relationship deck,Fair Play,Out,External admin,Healthcare (Adults),false,
+Core relationship deck,Fair Play,Out,External admin,Grooming (Adults),false,
+Core relationship deck,Fair Play,Out,External admin,Career Development,false,
+Core relationship deck,Fair Play,Out,External admin,Community Engagement,false,
+Core relationship deck,Fair Play,Out,External admin,Philanthropy,false,
+Core relationship deck,Fair Play,Out,External admin,Volunteering,false,
+Core relationship deck,Fair Play,Out,External admin,Friends (Couple),false,Maintaining couple-level friendships
+Core relationship deck,Fair Play,Out,External admin,Travel Booking,false,
+Core relationship deck,Fair Play,Caregiving,Child care,Bathing & Grooming (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Bedtime (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Morning Routine (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Feeding (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Clothing (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Lunch Box,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Health Appointments (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Dental (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Illness (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Discipline & Boundaries,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Listening (Kids),true,Emotional attunement and availability
+Core relationship deck,Fair Play,Caregiving,Child care,Hard Questions (Kids),true,"Death, sex, values, identity"
+Core relationship deck,Fair Play,Caregiving,Child care,Worrying (About Kids),true,Mental load of child welfare
+Core relationship deck,Fair Play,Caregiving,Child care,Imagination & Play,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Reading (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Homework Help,true,
+Core relationship deck,Fair Play,Caregiving,Child care,School Administration,true,"Forms, portals, communications"
+Core relationship deck,Fair Play,Caregiving,Child care,Teacher Communication,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Tutoring & Enrichment,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Extracurricular Activities,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Drop-off & Pick-up,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Playdates,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Friendship Cultivation (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Parties (Kids),true,
+Core relationship deck,Fair Play,Caregiving,Child care,Birthday Celebrations (Kids),true,Friends' birthday logistics
+Core relationship deck,Fair Play,Caregiving,Child care,Nights Out & Babysitter,true,"Finding, booking, briefing caregivers"
+Core relationship deck,Fair Play,Caregiving,Child care,Kindness & Charitable Acts (Kids),true,Teaching empathy and giving
+Core relationship deck,Fair Play,Caregiving,Child care,Spiritual Development,true,
+Core relationship deck,Fair Play,Caregiving,Child care,Magic & Wonder (Kids),true,"Cultivating joy, curiosity, surprise"
+Core relationship deck,Fair Play,Caregiving,Child care,Special Needs,false,Only relevant when applicable
+Core relationship deck,Fair Play,Magic,Relationship rituals,Couple's Relationship,false,Tending to the partnership itself
+Core relationship deck,Fair Play,Magic,Relationship rituals,Date Night,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Anniversary,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Calendar Management,false,Family-wide scheduling
+Core relationship deck,Fair Play,Magic,Relationship rituals,Family Fun,true,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Family Meeting,true,Regular check-ins as a family unit
+Core relationship deck,Fair Play,Magic,Relationship rituals,Traditions & Rituals,true,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Memory Making,true,"Photos, albums, storytelling"
+Core relationship deck,Fair Play,Magic,Relationship rituals,Keepsakes & Photos,true,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Holiday Celebrations,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Holiday Cards,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Birthday Celebrations (Adults/Family),false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Gift Buying,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Thank-you Notes,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Cards & Correspondence,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Hosting,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Extended Family,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Vacation Planning,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Weekend Plans,false,
+Core relationship deck,Fair Play,Magic,Relationship rituals,Couple's Friends,false,Social life as a couple
+Core relationship deck,Fair Play,Wild,Major life events,Pregnancy & Birth,false,
+Core relationship deck,Fair Play,Wild,Major life events,New Baby,true,Logistics of a new child joining
+Core relationship deck,Fair Play,Wild,Major life events,New Pet,false,
+Core relationship deck,Fair Play,Wild,Major life events,Moving & Housing,false,
+Core relationship deck,Fair Play,Wild,Major life events,Major Home Projects,false,
+Core relationship deck,Fair Play,Wild,Major life events,Home Emergencies,false,
+Core relationship deck,Fair Play,Wild,Major life events,Financial Setbacks,false,
+Core relationship deck,Fair Play,Wild,Major life events,Job Changes,false,
+Core relationship deck,Fair Play,Wild,Major life events,Serious Illness,false,
+Core relationship deck,Fair Play,Wild,Major life events,Medical Crises,false,
+Core relationship deck,Fair Play,Wild,Major life events,Mental Health,false,
+Core relationship deck,Fair Play,Wild,Major life events,Aging & Elder Care,false,
+Core relationship deck,Fair Play,Wild,Major life events,Death & Grieving,false,
+Core relationship deck,Fair Play,Wild,Major life events,Difficult Conversations,false,
+Core relationship deck,Fair Play,Unicorn Space,Personal space,Unicorn Space (Partner 1),true,Protected time for personal passions
+Core relationship deck,Fair Play,Unicorn Space,Personal space,Unicorn Space (Partner 2),true,Protected time for personal passions

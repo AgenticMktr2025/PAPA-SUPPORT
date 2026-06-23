@@ -1,0 +1,13 @@
+family,deck,suit,card_count
+Core relationship deck,Fair Play,Home,20
+Core relationship deck,Fair Play,Out,14
+Core relationship deck,Fair Play,Caregiving,30
+Core relationship deck,Fair Play,Magic,20
+Core relationship deck,Fair Play,Wild,14
+Core relationship deck,Fair Play,Unicorn Space,2
+Children-focused subset,Fair Play,Home,3
+Children-focused subset,Fair Play,Out,0
+Children-focused subset,Fair Play,Caregiving,29
+Children-focused subset,Fair Play,Magic,5
+Children-focused subset,Fair Play,Wild,1
+Children-focused subset,Fair Play,Unicorn Space,2
